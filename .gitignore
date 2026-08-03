@@ -1,0 +1,9 @@
+# Exclude assets overview dashboard directory
+assets/
+
+# OS & Environment files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+node_modules/
